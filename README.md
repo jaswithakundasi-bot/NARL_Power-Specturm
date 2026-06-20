@@ -480,15 +480,15 @@ Results (E-W, N-S, Detectability)
 
 ## 🔗 Links
 
-- **Repository:** https://github.com/chetnareddy-2005/PowerSpectrum
+- **Repository:**  https://github.com/jaswithakundasi-bot/NARL_Power-Specturm
 - **Report Issues:** GitHub Issues page
 
 ---
 
 ## 👨‍💻 Author
 
-**Chetna Reddy**  
-GitHub: https://github.com/chetnareddy-2005
+**KUNDASI JASWITHA**  
+GitHub: https://github.com/jaswithakundasi-bot
 
 ---
 
